@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: 'Poppins', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+  --color-calm-gold: #cdae75;
+  --color-pawdio-beige: #d6c3a5;
+  --color-soft-ivory: #f6f3ee;
+  --color-warm-gray: #6f665b;
+}
+
+:root {
+  --pawdio-beige: #d6c3a5;
+  --soft-ivory: #f6f3ee;
+  --calm-gold: #cdae75;
+  --warm-gray: #6f665b;
+  --pure-white: #ffffff;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, .font-brand {
+  font-family: 'Poppins', sans-serif;
+}
+

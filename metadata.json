@@ -1,0 +1,7 @@
+{
+  "name": "Pawdio Brand Vector Studio",
+  "description": "Professional vector colorization, brand palette matching, and SVG export suite for Pawdio Corporation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
